@@ -1,0 +1,14 @@
+{
+  "name": "csv-cleaner",
+  "version": "1.0.0",
+  "description": "Clean a messy CSV export: trim stray spaces, remove empty rows, drop duplicate rows. No dependencies.",
+  "type": "module",
+  "bin": {
+    "csv-cleaner": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "test": "bun test"
+  },
+  "license": "MIT"
+}
